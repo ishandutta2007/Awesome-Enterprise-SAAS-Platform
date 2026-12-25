@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Fusion Cloud Applications (SaaS Platform)](https://oracle.com)**  
-
-  Comprehensive suite of enterprise cloud applications uniting ERP, Enterprise Performance Management (EPM), Supply Chain & Manufacturing (SCM), Human Capital Management (HCM), and Customer Experience (CX).
-
-
-
-- **[Salesforce (Customer 360 & Agentforce)](https://salesforce.com)**  
-
-  World's leading cloud CRM and enterprise application platform uniting Sales Cloud, Service Cloud, Marketing Cloud, Commerce Cloud, Slack, Tableau, and MuleSoft.
-
-
-
-- **[ServiceNow (Now Platform)](https://servicenow.com)**  
-
-  Enterprise workflow automation cloud connecting IT Service Management (ITSM), IT Operations (ITOM), HR Service Delivery (HRSD), Customer Service, and low-code App Engine.
-
-
-
-- **[Workday](https://workday.com)**  
-
-  Cloud-native enterprise management suite uniting Human Capital Management (HCM), Financial Management, Adaptive Planning, and Spend Management on a single unified data core.
-
-
-
-- **[SAP Cloud (SAP S/4HANA Cloud, SuccessFactors & BTP)](https://sap.com)**  
-
-  Global enterprise cloud software portfolio integrating ERP financials, supply chain, procurement (Ariba), HR (SuccessFactors), and the SAP Business Technology Platform (BTP).
-
-
-
-- **[Microsoft Dynamics 365 & Power Platform](https://microsoft.com)**  
-
-  Modular suite of cloud ERP and CRM applications tightly integrated with Microsoft 365, Teams, Azure, and Power Platform low-code automation.
-
-
-
-- **[Atlassian Cloud (Jira, Confluence, Bitbucket & JSM)](https://atlassian.com)**  
-
-  Collaborative work management, DevOps, and IT service desk cloud platform empowering software, IT, and business teams to plan, track, document, and ship work together.
-
-
-
-- **[Adobe Experience Cloud](https://adobe.com)**  
-
-  Enterprise digital experience and marketing suite uniting Adobe Experience Manager (AEM), Real-Time CDP, Marketo Engage, Analytics, and Workfront.
-
-
-
-- **[HubSpot](https://hubspot.com)**  
-
-  Unified cloud customer platform combining CRM, Marketing Hub, Sales Hub, Service Hub, Content Hub, and Operations Hub for scaling enterprises.
-
-
-
-- **[Zendesk](https://zendesk.com)**  
-
-  Omnichannel customer service and engagement SaaS platform uniting AI-powered ticketing, live chat, voice, help center knowledge bases, and Zendesk Sell CRM.
+| Platform | Description | Company Size (Annual Revenue) | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Dynamics 365 & Power Platform](https://microsoft.com)** | Modular suite of cloud ERP and CRM applications tightly integrated with Microsoft 365, Teams, Azure, and Power Platform low-code automation. | **$331.84B** (FY26) | **$65/user/month** (Sales Professional, billed annually; Team Member from $8/user/month) | **30-day free trial** for individual apps (no credit card required; work/school email needed, includes sample data) |
+| **[Oracle Fusion Cloud Applications (SaaS Platform)](https://oracle.com)** | Comprehensive suite of enterprise cloud applications uniting ERP, Enterprise Performance Management (EPM), Supply Chain & Manufacturing (SCM), Human Capital Management (HCM), and Customer Experience (CX). | **$67.4B** (FY26) | **~$120/user/month** (PPM; Financials/ERP ~$500–$559+/user/month, typically 25-user minimum) | **Sales-led PoC / Demo only** for Fusion Apps (no self-serve app trial; OCI offers Always Free tier + $300 30-day infra credits) |
+| **[Salesforce (Customer 360 & Agentforce)](https://salesforce.com)** | World's leading cloud CRM and enterprise application platform uniting Sales Cloud, Service Cloud, Marketing Cloud, Commerce Cloud, Slack, Tableau, and MuleSoft. | **$41.53B** (FY26) | **$25/user/month** (Starter Suite; Pro Suite $100/user/month billed annually) | **Free Suite ($0)** for small user counts with basic CRM; **30-day free trial** for Starter/Pro/Core (no credit card required) |
+| **[SAP Cloud (SAP S/4HANA Cloud, SuccessFactors & BTP)](https://sap.com)** | Global enterprise cloud software portfolio integrating ERP financials, supply chain, procurement (Ariba), HR (SuccessFactors), and the SAP Business Technology Platform (BTP). | **€36.80B (~$40B)** (FY25) | **~$200/user/month** (baseline S/4HANA Cloud subscription, typically 15-user minimum) | **30-day free trial** for SAP S/4HANA Cloud Public Edition (includes sample data and guided tours; extendable) |
+| **[Adobe Experience Cloud](https://adobe.com)** | Enterprise digital experience and marketing suite uniting Adobe Experience Manager (AEM), Real-Time CDP, Marketo Engage, Analytics, and Workfront. | **$26.64B** (FY26) | **~$1,000–$2,000+/month** (Marketo Engage Growth/Select annual contract, scaled by database size) | **Sales-led demo / PoC only** (no public self-serve free trial or free tier for Experience Cloud) |
+| **[ServiceNow (Now Platform)](https://servicenow.com)** | Enterprise workflow automation cloud connecting IT Service Management (ITSM), IT Operations (ITOM), HR Service Delivery (HRSD), Customer Service, and low-code App Engine. | **$15.43B** (TTM Q3 2026) | **~$70–$200+/user/month** (ITSM Foundation fulfiller seat, billed annually) | **Free Personal Developer Instance (PDI)** for learning/testing only (reclaimed after 10 days of inactivity; no production free trial) |
+| **[Workday](https://workday.com)** | Cloud-native enterprise management suite uniting Human Capital Management (HCM), Financial Management, Adaptive Planning, and Spend Management on a single unified data core. | **$9.55B** (FY26) | **$35–$100+ PEPM** (core HCM; ~$100K+/year typical minimum annual contract) | **30-day free trial** for Workday Adaptive Planning only (core HCM/Financials require sales-led demo) |
+| **[Atlassian Cloud (Jira, Confluence, Bitbucket & JSM)](https://atlassian.com)** | Collaborative work management, DevOps, and IT service desk cloud platform empowering software, IT, and business teams to plan, track, document, and ship work together. | **$6.57B** (FY26) | **$9.05/user/month** (Jira Standard) | **Free forever** for up to **10 users** (2 GB storage, 100 automation runs/month, 100 email notifications/day, community support) |
+| **[HubSpot](https://hubspot.com)** | Unified cloud customer platform combining CRM, Marketing Hub, Sales Hub, Service Hub, Content Hub, and Operations Hub for scaling enterprises. | **$3.13B** (FY25) | **$15/seat/month** (Starter tier, billed annually) | **Free forever** for up to **2 users**, **1,000 contacts**, **2,000 marketing emails/month**, 1 deal pipeline, 10 custom properties (with HubSpot branding) |
+| **[Zendesk](https://zendesk.com)** | Omnichannel customer service and engagement SaaS platform uniting AI-powered ticketing, live chat, voice, help center knowledge bases, and Zendesk Sell CRM. | **~$2.0B+ ARR** (Private; $10.2B buyout valuation) | **$19/agent/month** (Support Team, billed annually; Suite Team $55/agent/month) | **14-day free trial** (full access to Suite Professional features, no credit card required) |
 
 
 
