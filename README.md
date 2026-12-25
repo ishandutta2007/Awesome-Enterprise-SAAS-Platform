@@ -55,7 +55,7 @@ The global **Enterprise SaaS** market is estimated at **$435B–$530B in 2026** 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="n8n stars"/></a>  
   Fair-code workflow automation and enterprise AI integration platform connecting 400+ SaaS apps, databases, and internal APIs.
@@ -135,3 +135,12 @@ Thank you for visiting **Awesome Enterprise SaaS Platform**! 🙏 If you found t
 - 🍴 **Forking** and contributing new platforms or updates
 - 📢 **Sharing** it with your team or network
 - ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-SAAS-Platform&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-SAAS-Platform_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-SAAS-Platform_growth.svg">
+  </picture>
+</a>
