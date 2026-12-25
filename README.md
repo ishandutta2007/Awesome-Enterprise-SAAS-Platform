@@ -1,46 +1,42 @@
-# Awesome-Enterprise-SAAS-Platform
+![Awesome Enterprise SaaS Platform](assets/banner.svg)
 
-## Top Enterprise SaaS Platform Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-SAAS-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-SAAS-Platform?style=flat-square&color=gold" alt="Repo Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-SAAS-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Enterprise SaaS Platform
 
+> **Curated Directory of Top Enterprise SaaS Platforms, Cloud ERP/CRM/HCM Suites, ITSM Tools & Self-Hosted Open-Source Alternatives**  
+> *Focused on All-in-One Business Suites (ERP/CRM/HCM), IT Service Management (ITSM), Collaborative Work & DevOps Hubs, Customer Experience & Support, Digital Workplaces & Composable Low-Code Platforms.*  
+> **Last updated: December 2026**
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+This repository tracks notable **enterprise SaaS/commercial platforms** and **open-source GitHub projects** for building, running, and scaling core business operations—uniting ERP financials and supply chain, CRM sales and marketing, HCM human resources, IT Service Management (ITSM), collaborative documentation and issue tracking, omnichannel customer support, and low-code internal app builders.
 
-*Focused on All-in-One Business Suites (ERP/CRM/HCM), IT Service Management (ITSM), Collaborative Work & DevOps Hubs, Customer Experience & Support, Digital Workplaces & Composable Low-Code Platforms*  
+**Keywords:** `enterprise-saas`, `cloud-erp`, `enterprise-crm`, `itsm`, `hcm`, `open-source-erp`, `self-hosted-saas`, `low-code-platform`, `awesome-list`
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise SaaS Platforms**. These multi-tenant cloud application suites and self-hosted enterprise ecosystems run core business operations—uniting ERP financials and supply chain, CRM sales and marketing, HCM human resources, IT Service Management (ITSM), collaborative documentation and issue tracking, omnichannel customer support, and low-code app builders.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Enterprise SaaS** market is estimated at **$435B–$530B in 2026** (up from ~$315B–$464B in 2025, growing at 11%–17% CAGR), driven by cloud-first digital transformation and AI-native autonomous workflows. The sector is **moderately concentrated** at the top—where a handful of mega-cap platforms (Microsoft, Oracle, Salesforce, SAP, ServiceNow) capture the majority of core ERP/CRM/ITSM spend—while remaining **highly fragmented** at the edge across thousands of specialized vertical SaaS and open-source point solutions.
 
-**Examples** include Oracle Fusion Cloud Applications (SaaS Platform), Salesforce, ServiceNow, Workday, SAP Cloud (S/4HANA & BTP), Microsoft Dynamics 365, Atlassian Cloud, Adobe Experience Cloud, HubSpot, and Zendesk (the category leaders). 
+---
 
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, all-in-one ERP/CRM/HCM suites (Odoo Community, ERPNext, Frappe Framework, Corteza, Dolibarr), modern CRM & customer support platforms (Twenty, SuiteCRM, Chatwoot, Zammad), ITSM & asset management (GLPI, iTop, Snipe-IT), collaborative work/wiki hubs (Plane, Huly, OpenProject, Outline, Nextcloud Hub), and low-code internal app builders (Appsmith, Directus, Budibase, n8n) — ideal for CIOs, enterprise architects, SaaS founders, and platform engineering teams.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 🏢 SaaS/Hosted Platforms
 
 | Platform | Description | Company Size (Annual Revenue) | Pricing (Starting Tier) | Free Tier / Trial Limits |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,120 +51,87 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[HubSpot](https://hubspot.com)** | Unified cloud customer platform combining CRM, Marketing Hub, Sales Hub, Service Hub, Content Hub, and Operations Hub for scaling enterprises. | **$3.13B** (FY25) | **$15/seat/month** (Starter tier, billed annually) | **Free forever** for up to **2 users**, **1,000 contacts**, **2,000 marketing emails/month**, 1 deal pipeline, 10 custom properties (with HubSpot branding) |
 | **[Zendesk](https://zendesk.com)** | Omnichannel customer service and engagement SaaS platform uniting AI-powered ticketing, live chat, voice, help center knowledge bases, and Zendesk Sell CRM. | **~$2.0B+ ARR** (Private; $10.2B buyout valuation) | **$19/agent/month** (Support Team, billed annually; Suite Team $55/agent/month) | **14-day free trial** (full access to Suite Professional features, no credit card required) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
 
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="n8n stars"/></a>  
+  Fair-code workflow automation and enterprise AI integration platform connecting 400+ SaaS apps, databases, and internal APIs.
 
+- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** <a href="https://github.com/makeplane/plane/stargazers"><img src="https://img.shields.io/github/stars/makeplane/plane?style=social&color=white" alt="Plane stars"/></a>  
+  Modern open-source Jira and Linear alternative offering Agile sprints, issue tracking, cycles, modules, and collaborative pages.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com)**  
+- **[Twenty (`twentyhq/twenty`)](https://github.com/twentyhq/twenty)** <a href="https://github.com/twentyhq/twenty/stargazers"><img src="https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white" alt="Twenty stars"/></a>  
+  Sleek open-source Salesforce and HubSpot alternative built with TypeScript, React, and PostgreSQL featuring custom objects, Kanban pipelines, and GraphQL/REST APIs.
 
-  Flagship all-in-one open-source enterprise business suite uniting CRM, Sales, Double-Entry Accounting, Inventory, Manufacturing (MRP), HR, Project Management, Website Builder, and E-Commerce.
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Odoo stars"/></a>  
+  Flagship all-in-one open-source enterprise business suite uniting CRM, Sales, Double-Entry Accounting, Inventory, Manufacturing (MRP), HR, Project Management, and E-Commerce.
 
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="ERPNext stars"/></a>  
+  Comprehensive, metadata-driven open-source ERP built on the Frappe Framework covering Accounting, HR & Payroll, CRM, Helpdesk, Manufacturing, and BI.
 
+- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot/stargazers)** <a href="https://github.com/chatwoot/chatwoot/stargazers"><img src="https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white" alt="Chatwoot stars"/></a>  
+  Open-source omnichannel customer support and ticketing platform (Zendesk alternative) uniting live chat, email, WhatsApp, social channels, and team collaboration.
 
-- **[ERPNext (`frappe/erpnext`) & Frappe Framework (`frappe/frappe`)](https://github.com)**  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** <a href="https://github.com/outline/outline/stargazers"><img src="https://img.shields.io/github/stars/outline/outline?style=social&color=white" alt="Outline stars"/></a>  
+  Fast, collaborative team knowledge base and enterprise wiki (Confluence/Notion alternative) with SSO, granular permissions, and real-time editing.
 
-  Comprehensive, metadata-driven open-source ERP and low-code application ecosystem covering Accounting, HR & Payroll (`Frappe HR`), CRM (`Frappe CRM`), Helpdesk (`Frappe Helpdesk`), Manufacturing, and BI (`Frappe Insights`).
+- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** <a href="https://github.com/appsmithorg/appsmith/stargazers"><img src="https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white" alt="Appsmith stars"/></a>  
+  Low-code open-source platform for building internal enterprise dashboards, admin panels, and CRUD apps connected to any database or REST/GraphQL API.
 
+- **[Directus (`directus/directus`)](https://github.com/directus/directus)** <a href="https://github.com/directus/directus/stargazers"><img src="https://img.shields.io/github/stars/directus/directus?style=social&color=white" alt="Directus stars"/></a>  
+  Composable open-source data platform and headless CMS that wraps any SQL database with instant REST/GraphQL APIs, workflows, and a no-code admin app.
 
+- **[Nextcloud (`nextcloud/server`)](https://github.com/nextcloud/server)** <a href="https://github.com/nextcloud/server/stargazers"><img src="https://img.shields.io/github/stars/nextcloud/server?style=social&color=white" alt="Nextcloud stars"/></a>  
+  Self-hosted enterprise digital workplace and content collaboration hub providing file sync, office editing, video calls, and calendar/mail integration.
 
-- **[Twenty (`twentyhq/twenty`)](https://github.com)**  
+- **[Budibase (`budibase/budibase`)](https://github.com/budibase/budibase)** <a href="https://github.com/budibase/budibase/stargazers"><img src="https://img.shields.io/github/stars/budibase/budibase?style=social&color=white" alt="Budibase stars"/></a>  
+  Open-source low-code platform for creating internal business tools, approval workflows, and enterprise portals in minutes.
 
-  Modern, sleek open-source Salesforce and HubSpot alternative built with TypeScript, React, and PostgreSQL featuring custom objects, Kanban pipelines, workflows, and GraphQL/REST APIs.
+- **[OpenProject (`opf/openproject`)](https://github.com/opf/openproject)** <a href="https://github.com/opf/openproject/stargazers"><img src="https://img.shields.io/github/stars/opf/openproject?style=social&color=white" alt="OpenProject stars"/></a>  
+  Enterprise open-source project and portfolio management software featuring multi-project Gantt timelines, Agile boards, time tracking, and budgeting.
 
+- **[Snipe-IT (`snipe/snipe-it`)](https://github.com/snipe/snipe-it)** <a href="https://github.com/snipe/snipe-it/stargazers"><img src="https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white" alt="Snipe-IT stars"/></a>  
+  Leading open-source IT Asset Management (ITAM) system for tracking hardware, software licenses, accessories, and compliance audits.
 
+- **[Dolibarr (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** <a href="https://github.com/Dolibarr/dolibarr/stargazers"><img src="https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white" alt="Dolibarr stars"/></a>  
+  Modular open-source ERP and CRM suite for managing invoices, orders, inventory, HR, and projects.
 
-- **[SuiteCRM (`salesagility/SuiteCRM`) & EspoCRM (`espocrm/espocrm`)](https://github.com)**  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** <a href="https://github.com/glpi-project/glpi/stargazers"><img src="https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white" alt="GLPI stars"/></a>  
+  Industry-standard open-source IT Service Management (ITSM) and CMDB platform—a powerful self-hosted alternative to ServiceNow and Jira Service Management.
 
-  Enterprise-grade open-source CRM platforms delivering full-featured lead/opportunity pipelines, BPM workflow automation, quotes/contracts, case management, and granular RBAC.
+- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** <a href="https://github.com/zammad/zammad/stargazers"><img src="https://img.shields.io/github/stars/zammad/zammad?style=social&color=white" alt="Zammad stars"/></a>  
+  Open-source helpdesk and customer support ticketing system with SLA management, multi-channel routing, and full-text search.
 
+- **[SuiteCRM (`salesagility/SuiteCRM`)](https://github.com/salesagility/SuiteCRM)** <a href="https://github.com/salesagility/SuiteCRM/stargazers"><img src="https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white" alt="SuiteCRM stars"/></a>  
+  Enterprise-grade open-source CRM delivering lead/opportunity pipelines, workflow automation, quotes/contracts, and granular RBAC.
 
+- **[EspoCRM (`espocrm/espocrm`)](https://github.com/espocrm/espocrm)** <a href="https://github.com/espocrm/espocrm/stargazers"><img src="https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white" alt="EspoCRM stars"/></a>  
+  Lightweight, customizable open-source CRM and BPM platform for sales automation, customer support, and marketing.
 
-- **[GLPI (`glpi-project/glpi`) & iTop (`Combodo/iTop`)](https://github.com)**  
+- **[Corteza (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** <a href="https://github.com/cortezaproject/corteza/stargazers"><img src="https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white" alt="Corteza stars"/></a>  
+  100% open-source low-code enterprise CRM and internal application platform designed as a self-hosted Salesforce alternative.
 
-  Industry-standard open-source IT Service Management (ITSM) and CMDB platforms—serving as powerful self-hosted alternatives to ServiceNow and Jira Service Management for ticketing, SLAs, and asset inventories.
+---
 
+## 🤝 How to Contribute
 
+Contributions are welcome! 🎉 Please open a Pull Request to add new enterprise SaaS platforms, update pricing/revenue data, or add active open-source projects. Keep descriptions factual and link to official sites.
 
-- **[Chatwoot (`chatwoot/chatwoot`) & Zammad (`zammad/zammad`)](https://github.com)**  
+---
 
-  Modern open-source omnichannel customer support and ticketing platforms (Zendesk alternatives) uniting live chat, email, WhatsApp, social channels, SLA rules, and team collaboration.
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-SAAS-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-SAAS-Platform&type=date&legend=top-left)
 
+---
 
-- **[Plane (`makeplane/plane`) & OpenProject (`opf/openproject`)](https://github.com)**  
+## 💖 Support
 
-  Leading open-source Jira, Linear, and Asana alternatives offering Agile sprints, multi-project Gantt timelines, issue tracking, collaborative pages, and portfolio budgeting.
-
-
-
-- **[Huly (`hcengineering/platform`)](https://github.com)**  
-
-  All-in-one open-source enterprise productivity platform uniting Linear-style project tracking, Slack-style team chat, Notion-like docs, CRM, and GitHub synchronization in a single workspace.
-
-
-
-- **[Nextcloud Hub (`nextcloud/server`)](https://github.com)**  
-
-  Self-hosted open-source digital workplace and Microsoft 365 / Google Workspace alternative uniting file sync/share, Collabora/OnlyOffice document editing, Talk video meetings, Mail, Calendar, and Deck.
-
-
-
-- **[Outline (`outline/outline`) & BookStack (`BookStackApp/BookStack`)](https://github.com)**  
-
-  Fast, collaborative open-source team knowledge bases and Confluence/Notion alternatives organizing SOPs, product specs, and company wikis with SSO and instant search.
-
-
-
-- **[Mattermost (`mattermost/mattermost`) & Zulip (`zulip/zulip`)](https://github.com)**  
-
-  High-security, self-hosted open-source enterprise team messaging platforms (Slack/Teams alternatives) featuring threaded channels, workflow playbooks, webhooks, and compliance archiving.
-
-
-
-- **[Corteza (`cortezaproject/corteza`)](https://github.com)**  
-
-  Enterprise-grade open-source low-code platform and CRM/service cloud engineered as a self-hosted Salesforce alternative with visual workflow automation, namespace isolation, and federated identity.
-
-
-
-- **[Appsmith (`appsmithorg/appsmith`) & Budibase (`Budibase/budibase`)](https://github.com)**  
-
-  Leading open-source low-code internal application builders (Power Apps / Retool alternatives) enabling teams to connect SQL/NoSQL databases and REST/GraphQL APIs to custom admin portals in minutes.
-
-
-
-- **[Directus (`directus/directus`) & NocoDB (`nocodb/nocodb`)](https://github.com)**  
-
-  Versatile open-source composable data platforms wrapping PostgreSQL/MySQL with instant REST/GraphQL APIs, no-code spreadsheet/Kanban studios, digital asset management, and automated flows.
-
-
-
-- **[n8n (`n8n-io/n8n`) & Activepieces (`activepieces/activepieces`)](https://github.com)**  
-
-  Self-hostable workflow automation and iPaaS platforms connecting 400+ SaaS apps, databases, webhooks, and AI agents across internal business operations.
-
-
-
-- **[Drupal (`drupal/drupal`) & Payload CMS (`payloadcms/payload`)](https://github.com)**  
-
-  Enterprise open-source Digital Experience Platforms (DXP) and headless CMS engines powering multi-site web portals, localized content workflows, and omnichannel API delivery.
-
-
-
-- **[Medusa (`medusajs/medusa`) & Saleor (`saleor/saleor`)](https://github.com)**  
-
-  Modern, composable open-source headless e-commerce platforms delivering multi-region catalogs, order management, B2B/B2C storefronts, and modular plugin ecosystems.
-
-
-
-- **[Mautic (`mautic/mautic`) & Listmonk (`knadh/listmonk`)](https://github.com)**  
-
-  Premier open-source marketing automation and high-throughput newsletter/campaign platforms providing lead scoring, customer segmentation, multi-channel journeys, and analytics.
-
-
-
-- **[Keycloak (`keycloak/keycloak`) & Authentik (`goauthentik/authentik`)](https://github.com)**  
-
-  CNCF and modern open-source Identity and Access Management (IAM) providers delivering centralized SSO (OIDC/SAML), MFA/Passkeys, and SCIM provisioning across every self-hosted enterprise app.
+Thank you for visiting **Awesome Enterprise SaaS Platform**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new platforms or updates
+- 📢 **Sharing** it with your team or network
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
